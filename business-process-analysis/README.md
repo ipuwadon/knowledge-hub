@@ -8,21 +8,21 @@ It simulates a simplified **insurance claim workflow system** with modular packa
 ## 📂 Project Structure
 
 business-process-analysis/
-│
-├── tables/          # Database schema
-│   ├── customers.sql
-│   ├── claims.sql
-│   ├── claim_audit.sql
-│   ├── payments.sql
-│
-├── packages/        # Business logic modules
-│   ├── pkg_claims.pks / .pkb
-│   ├── pkg_payments.pks / .pkb
-│   ├── pkg_audit.pks / .pkb
-│
-└── functions/       # Utility and reporting functions
-├── fn_get_claim_status.sql
-├── fn_get_customer_summary.sql
+
+tables/ # Database schema
+- customers.sql
+- claims.sql
+- claim_audit.sql
+- payments.sql
+
+packages/ # Business logic modules
+- pkg_claims.pks / .pkb
+- pkg_payments.pks / .pkb
+- pkg_audit.pks / .pkb
+
+functions/ # Utility and reporting functions
+- fn_get_claim_status.fnc
+- fn_get_customer_summary.fnc
 
 ---
 
@@ -73,16 +73,17 @@ This repository shows how developers and analysts can:
 ## 🔄 Business Workflow Diagram
 
 flowchart TD
-    A[Customer] --> B[Submit Claim]
-    B --> C{Review Claim}
-    C -->|Approve| D[Claim Approved]
-    C -->|Reject| E[Claim Rejected]
-    D --> F[Audit Log: Approved]
-    E --> F[Audit Log: Rejected]
-    D --> G[Finalize Payment]
-    G --> H[Audit Log: Payment]
-    H --> I[Reporting Functions]
-    I --> J[Customer Summary]
+1. A[Customer] --> B[Submit Claim]
+2. B --> C{Review Claim}
+3. C -->|Approve| D[Claim Approved]
+4. C -->|Reject| E[Claim Rejected]
+5. D --> F[Audit Log: Approved]
+6. E --> F[Audit Log: Rejected]
+7. D --> G[Finalize Payment]
+8. G --> H[Audit Log: Payment]
+9. H --> I[Reporting Functions]
+10. I --> J[Customer Summary]
+
 	
 
 ---
