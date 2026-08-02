@@ -1,0 +1,9 @@
+CREATE TABLE claims (
+    claim_id     NUMBER PRIMARY KEY,
+    customer_id  NUMBER,
+    status       VARCHAR2(20),
+    amount       NUMBER,
+    created_date DATE,
+    FOREIGN KEY (customer_id) REFERENCES customers(customer_id)
+);
+/

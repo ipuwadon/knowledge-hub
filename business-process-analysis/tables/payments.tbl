@@ -1,0 +1,9 @@
+CREATE TABLE payments (
+    payment_id   NUMBER PRIMARY KEY,
+    claim_id     NUMBER,
+    amount       NUMBER,
+    payment_date DATE,
+    status       VARCHAR2(20),
+    FOREIGN KEY (claim_id) REFERENCES claims(claim_id)
+);
+/

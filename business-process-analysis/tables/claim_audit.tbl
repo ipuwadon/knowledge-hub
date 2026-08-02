@@ -1,0 +1,7 @@
+CREATE TABLE claim_audit (
+    audit_id     NUMBER PRIMARY KEY,
+    claim_id     NUMBER,
+    action       VARCHAR2(100),
+    action_date  DATE
+);
+/
